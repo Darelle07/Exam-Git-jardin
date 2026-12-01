@@ -1,0 +1,13 @@
+Partie5 - QUESTIONNAIRE FINAL
+La commande git switch -c nom-branche permet de créer une nouvelle branche et de s'y placer directement.
+Les trois zones de Git sont :  
+ -Working Directory (répertoire de travail).     -Staging Area (zone d'attente).          -Repository (dépôt Git ou historique des commits).
+Git insère les marqueurs suivants lors d'un conflit : 
+   <<<<<<< HEAD.        =======                   >>>>>>> nom-de-branche
+La commande git merge --abort annule la fusion en cours et revient à l'état précédent le début de la fusion.
+La commande git restore --staged nom-du-fichier retire un fichier de la zone d'attente sans le supprimer du disque.
+La commande git mv ancien-nom nouveau-nom permet de renommer ou déplacer un fichier suivi par Git.
+Le fichier .gitignore sert à indiquer à Git les fichiers et dossiers qu'il ne doit pas suivre. Exemple de contenu :                                .env.                                  *.log.                               temp/
+Les commandes sont :    git diff : affiche les différences entre le répertoire de travail et la zone d'attente.                  git diff --staged : affiche les différences entre la zone d'attente et le dernier commit.
+Les commits fréquents et de petite taille permettent de mieux suivre les modifications, de retrouver plus facilement les erreurs et de revenir à une version précédente.
+La commande git push -u origin main permet d'envoyer la branche locale main vers le dépôt distant et de définir le suivi (upstream).
